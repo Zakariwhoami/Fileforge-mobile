@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FileForge</string>
+    <string name="title_activity_main">FileForge</string>
+    <string name="package_name">com.fileforge.app</string>
+    <string name="custom_url_scheme">com.fileforge.app</string>
+</resources>
